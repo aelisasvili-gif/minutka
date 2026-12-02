@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Карточка ядра бренда. Минутка на память</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{
+  --cream:#F8F3E4; --cream-2:#FDFBF3; --paper:#FFFFFF;
+  --plum:#8A4A6E; --plum-deep:#6B3B55; --plum-soft:#F1E9EE;
+  --sage:#DCE8D6; --ink:#2E2A33; --muted:#6E6470; --line:#E4DACD;
+}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@page{size:A4;margin:0}
+html,body{margin:0;padding:0}
+body{background:#EFE9DA;font:400 12px/1.42 'Nunito',Arial,sans-serif;color:var(--ink)}
+.sheet{width:794px;min-height:1123px;margin:0 auto;background:var(--cream-2);padding:26px 34px 14px;position:relative}
+.sheet::before{content:"";position:absolute;left:0;top:0;right:0;height:6px;background:linear-gradient(90deg,#DCC9A3 0 14%,#B9CDB1 14% 30%,#E9DFC8 30% 44%,#A9719A 44% 60%,#C9AECB 60% 76%,#6B3B55 76% 100%)}
+.kicker{font:800 10px/1 'Nunito';letter-spacing:.14em;text-transform:uppercase;color:var(--plum);margin:0 0 6px}
+h1{font:700 36px/1.05 'Caveat',cursive;color:var(--plum-deep);margin:0}
+.sub{font:italic 600 13.5px/1.3 'SourceSerif4',Georgia,serif;color:var(--plum);margin:3px 0 0}
+.lead{font:600 13px/1.42 'Nunito';color:var(--ink);margin:8px 0 0;max-width:640px}
+.kicker,.sub,.lead{position:relative}
+.shelf{display:flex;align-items:flex-end;gap:3px;height:22px;margin:8px 0 0}
+.shelf i{display:block;width:7px;border-radius:1px 2px 2px 1px}
+.shelf .s1{height:17px;background:#DCC9A3}
+.shelf .s2{height:20px;background:#B9CDB1}
+.shelf .s3{height:16px;background:#E9DFC8}
+.shelf .s4{height:21px;background:#A9719A}
+.shelf .s5{height:18px;background:#C9AECB}
+.shelf .s6{height:22px;background:#6B3B55}
+.shelf .alb{width:28px;height:22px;background:#F4F0E4;border-radius:1px 2px 2px 1px;position:relative}
+.shelf .alb::after{content:"";position:absolute;inset:6px 5px;background:#D9D1BF;border-radius:1px}
+.shelf .bar{flex:none;width:90px;height:4px;border-radius:2px;background:linear-gradient(180deg,#DCCFBE,#C6B7A3);margin:0 0 0 8px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 0}
+section{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px 11px;margin:0 0 8px}
+.lbl{font:800 10px/1 'Nunito';letter-spacing:.13em;text-transform:uppercase;color:var(--plum);margin:0 0 5px}
+p{margin:0 0 5px}
+p:last-child{margin-bottom:0}
+b,strong{font-weight:700}
+.utp{font:700 13px/1.4 'Nunito';color:var(--ink);background:var(--sage);border-radius:9px;padding:8px 10px;margin:0 0 7px}
+.ol{margin:0;padding:0;list-style:none}
+.ol li{position:relative;padding:0 0 0 22px;margin:0 0 5px}
+.ol li:last-child{margin-bottom:0}
+.ol .n{position:absolute;left:0;top:1px;width:14px;height:14px;border-radius:50%;background:var(--plum);color:#fff;font:800 9px/14px 'Nunito';text-align:center}
+.ticks{margin:0;padding:0;list-style:none}
+.ticks li{position:relative;padding:0 0 0 16px;margin:0 0 4px}
+.ticks li:last-child{margin-bottom:0}
+.ticks li::before{content:"✓";position:absolute;left:0;top:0;font-weight:800;color:var(--plum)}
+.offer{font:700 19px/1.25 'Caveat',cursive;color:#fff;background:var(--plum);border-radius:9px;padding:5px 10px 6px;margin:0 0 7px}
+.name{font:700 20px/1.1 'Caveat',cursive;color:var(--plum-deep);margin:0 0 2px}
+.q{font-style:italic;color:var(--plum);font-family:'SourceSerif4',Georgia,serif}
+.note{font-size:11.5px;color:var(--muted)}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:0 0 8px}
+.mini{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:9px 11px}
+.mini .lbl{margin-bottom:4px}
+.mini p{font-size:11px;line-height:1.4;margin:0}
+.proof{margin:0;padding:0;list-style:none;column-count:2;column-gap:16px}
+.proof li{position:relative;padding:0 0 0 14px;margin:0 0 4px;break-inside:avoid;font-size:11px;line-height:1.38}
+.proof li::before{content:"";position:absolute;left:0;top:4px;width:6px;height:6px;border-radius:2px;background:var(--plum);transform:rotate(45deg)}
+footer{margin:6px 0 0;padding:5px 0 0;border-top:1px solid var(--line);font:600 9.5px/1.4 'Nunito';color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="sheet">
+  <p class="kicker">Модуль 2 · Бренд и упаковка · Карточка ядра бренда</p>
+  <h1>Минутка на память</h1>
+  <p class="sub">дневник о ребёнке, который спрашивает сам</p>
+  <p class="lead">Вечером в Telegram приходит один вопрос о ребёнке. Мама отвечает строчкой за минуту, из ответов складывается книга о том, каким ребёнок был в этом году.</p>
+  <div class="shelf" aria-hidden="true"><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s4"></i><i class="s5"></i><i class="s6"></i><i class="alb"></i><i class="bar"></i></div>
+
+  <div class="cols">
+    <div>
+      <section>
+        <p class="lbl">Кто это</p>
+        <p>Для мам детей от 3 до 14 лет, Россия, Telegram. Первыми зовём маму, которая уже пробовала вести дневник и жалеет, что не записала. Создатель: Анастасия, мама двоих школьников, сама первый пользователь дневника.</p>
+      </section>
+      <section>
+        <p class="lbl">УТП</p>
+        <p class="utp">Дневник, который спрашивает сам: вечером приходит один вопрос о вашем ребёнке, вы отвечаете строчкой за минуту, и слова ребёнка остаются с вами.</p>
+        <ol class="ol">
+          <li><span class="n">1</span><b>Вопрос приходит сам.</b> Один в день, вечером. Есть кнопка «Поменять вопрос», пропущенный вечер не долг.</li>
+          <li><span class="n">2</span><b>По возрасту и по-русски.</b> Три полки: 3-7, 7-10 и 11-14 лет. Для школьников на русском аналогов не нашлось.</li>
+          <li><span class="n">3</span><b>Записи всегда мамины.</b> Машина не переписывает слова, каждый вопрос пишет человек, ИИ только за кулисами.</li>
+        </ol>
+        <p class="note" style="margin-top:6px">От соседей отличает одно: бумага и карточки ждут, пока их откроют, приложения для малышей кончаются в три года. Здесь вопрос приходит сам.</p>
+      </section>
+      <section>
+        <p class="lbl">Имя</p>
+        <p class="name">«Минутка на память»</p>
+        <p class="q" style="font-size:12px">подпись: «дневник о ребёнке, который спрашивает сам»</p>
+        <p style="margin-top:4px">«Минутка» повторяет обещание оффера, «на память» говорит о пользе, адрес @minutkanapamyatbot свободен. Первая строка знакомства: <span class="q">«Пока это было сегодня»</span>.</p>
+      </section>
+    </div>
+    <div>
+      <section>
+        <p class="lbl">Оффер</p>
+        <p class="offer">Для первых десяти семей, бесплатно</p>
+        <ul class="ticks">
+          <li>Проба 14 дней, без анкеты и без карты: бот спросит имя ребёнка и дату рождения.</li>
+          <li>Дальше подписка 199 ₽ в месяц, оплата за месяц вперёд, без автосписания.</li>
+          <li>Книга для печати 690 ₽, третьей ступенью после подписки.</li>
+          <li>«Забрать записи» бесплатная и всегда, файлом в чате.</li>
+        </ul>
+        <p class="note" style="margin-top:6px">Дневник ведёт живой человек: он читает ответы, чтобы подбирать вопросы получше. Книгу не обещаем, пока её нет: обещаем записи, из которых она соберётся.</p>
+      </section>
+      <section>
+        <p class="lbl">Голос</p>
+        <p><b>Характер:</b> тёплый, спокойный, честный. Архетип Опекун, рядом Славный малый.</p>
+        <p><b>Ключевая линия:</b> <span class="q">«Один вопрос вечером, чтобы через год помнить, каким был ребёнок»</span>.</p>
+        <p class="note">С мамой на «вы», ребёнок по имени, сообщения не длиннее двух строк. Без вины и долгов: «вы пропустили» запрещено. Обещаем только то, что уже есть.</p>
+      </section>
+    </div>
+  </div>
+
+  <div class="row3">
+    <div class="mini">
+      <p class="lbl">Миссия</p>
+      <p>Чтобы у каждого ребёнка была история о том, каким он был, а у мамы не было жалости о не записанном.</p>
+    </div>
+    <div class="mini">
+      <p class="lbl">Обещание</p>
+      <p>Память о словах ребёнка от 3 до 14 лет через один вечерний вопрос в Telegram и строчку в ответ.</p>
+    </div>
+    <div class="mini">
+      <p class="lbl">Ценности</p>
+      <p>Записи всегда мамины, забрать можно в любой момент. Без вины за пропущенный вечер. Минута, а не ритуал.</p>
+    </div>
+  </div>
+
+  <section style="margin-bottom:0">
+    <p class="lbl">Доказательства</p>
+    <ul class="proof">
+      <li>89 вопросов для 7-14 лет написаны, по полкам 7-10 и 11-14.</li>
+      <li>153 текста на 7 экранах, паспорт продукта по 7 урокам из 7.</li>
+      <li>Первая настоящая запись сделана 23 ноября 2026.</li>
+      <li>Облик выбран: шалфей и слива, Caveat и Nunito, 30 блоков экранов.</li>
+      <li>Подобного продукта в России не нашлось ни поиском, ни внутри Telegram.</li>
+      <li>Записи и фото настоящие, с согласия детей.</li>
+    </ul>
+  </section>
+
+  <footer>Собрано по шагам Недели 1 лагеря «На волне ИИ» и решениям от 25.11.2026. Полная карточка: файл 08-карточка-ядра-бренда.md, манифест в 08b-имена-и-манифест.md.</footer>
+</div>
+</body>
+</html>
